@@ -1,4 +1,4 @@
-const API="https://loginpage-backend-ldsu.onrender.com"
+const API="https://anime-app-backend-cur1.onrender.com"
 
 function register(){
 
@@ -21,8 +21,7 @@ password:password
 })
 
 })
-.then(res=>res.json())
-.then(data=>{
+.then(()=>{
 
 window.location="login.html"
 
@@ -54,13 +53,10 @@ password:password
 .then(data=>{
 
 if(data.status==="success"){
-
 window.location="dashboard.html"
-
 }
 
 else{
-
 let p=document.getElementById("popup")
 
 p.style.display="block"
@@ -68,7 +64,6 @@ p.style.display="block"
 setTimeout(()=>{
 p.style.display="none"
 },2000)
-
 }
 
 })
@@ -76,7 +71,5 @@ p.style.display="none"
 }
 
 function gotoLogin(){
-
 window.location="login.html"
-
 }
